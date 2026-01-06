@@ -1,0 +1,101 @@
+GOLD LAYER TABLE,COLUMN,DATATYPE
+capacity_detail_pt_c3_ra,CATEGORY INFORMATION,string
+capacity_detail_pt_c3_ra,FLIGHT_NUMBER,string
+capacity_detail_pt_c3_ra,FLIGHT_ZULU_DATE INFORMATION,string
+capacity_detail_pt_c3_ra,ORIGIN,string
+capacity_detail_pt_c3_ra,DESTINATION,string
+capacity_detail_pt_c3_ra,PACKAGE DETAILS,string
+capacity_detail_pt_c3_ra,"PRODUCT_TYPE CATEGORIZATION AS IP,IPD,IPF,OTHERS,FICP,IE,IED,IEF",string
+capacity_detail_pt_c3_ra,PACKAGE PICKUP_DATE,date
+capacity_detail_pt_c3_ra,THIS IS FOR POWERBI PURPOSE C3/C4,string
+capacity_detail_pt_c3_ra,TIMESTAMP DETAILS WHEN SPECIFIC RECORD CREATED,timestamp
+capacity_detail_pt_c3_ra,TIMESTAMP DETAILS WHEN SPECIFIC RECORD GOT UPDATED,timestamp
+,,
+capacity_bp_wp_ff_idc2,DATE,timestamp
+capacity_bp_wp_ff_idc3,REGION INFORMATION,string
+capacity_bp_wp_ff_idc4,Total Capacity Calculation done using Business Plan File related Information,double
+capacity_bp_wp_ff_idc5,Total Flight Calculation done using Business Plan File related Information,bigint
+capacity_bp_wp_ff_idc6,Total Net Weight Calculation done using Business Plan File related Information,double
+capacity_bp_wp_ff_idc7,Business Plan Information based calculated load factor,int
+capacity_bp_wp_ff_idc8,Business Plan Information based calculated Commercial Line haul net weight,double
+capacity_bp_wp_ff_idc9,Ratio of  Net Weight to Chargeable Weight calculated from Business Plan details,int
+capacity_bp_wp_ff_idc10,Total Flight Calculation done using Forecast File related Information,double
+capacity_bp_wp_ff_idc11,Total Net Weight Calculation done using  Forecast File related Information,double
+capacity_bp_wp_ff_idc12,White Tail Net weight Calculation done using Forecast File related Information,double
+capacity_bp_wp_ff_idc13,Total Capacity Calculation done using Forecast File related Information,double
+capacity_bp_wp_ff_idc14,Total Flight Calculation done using Weekly Plan File related Information,bigint
+capacity_bp_wp_ff_idc15,Total Net Weight Calculation done using Weekly Plan File related Information,double
+capacity_bp_wp_ff_idc16,Commercial Line Haul Net weight Calculation done using Weekly Plan related Information,double
+capacity_bp_wp_ff_idc17,Total Capacity Calculation done using Weekly Plan related Information,double
+capacity_bp_wp_ff_idc18,TIMESTAMP DETAILS WHEN SPECIFIC RECORD CREATED,timestamp
+capacity_bp_wp_ff_idc19,TIMESTAMP DETAILS WHEN SPECIFIC RECORD GOT UPDATED,timestamp
+,,
+capacity_detail_pt_RA,FLIGHT NUMBER,string
+capacity_detail_pt_RA,FLIGHT_ZULU_DATE INFORMATION,date
+capacity_detail_pt_RA,ORIGIN,string
+capacity_detail_pt_RA,CATEGORY INFORMATION,string
+capacity_detail_pt_RA,FLIGHT_DATE,string
+capacity_detail_pt_RA,P=Purple Flights; O=Orange Flights; E=ES flights; also inclusive of categoty Weekend and BOOST flights,string
+capacity_detail_pt_RA,,string
+capacity_detail_pt_RA,DESTINATION,string
+capacity_detail_pt_RA,Net_weight,string
+capacity_detail_pt_RA,ARP VALUE,string
+capacity_detail_pt_RA,VOID_POS,double
+capacity_detail_pt_RA,LOOK AT THE DECK AND DECIDE WHETHER UPPER_VOID_POS ,double
+capacity_detail_pt_RA,LOOK AT THE DECK AND DECIDE WHETHER LOWER_VOID_POS ,double
+capacity_detail_pt_RA,LOAD FACTOR,double
+capacity_detail_pt_RA,FLIGHT COUNT,int
+capacity_detail_pt_RA,PLANNED NET WEIGHT,double
+capacity_detail_pt_RA,NET_WEIGHT_DIFFERENCE,double
+capacity_detail_pt_RA,FLIGHT_COUNT,int
+capacity_detail_pt_RA,PACKAGE_VOLUME,double
+capacity_detail_pt_RA,ACTUAL_ULD_VOLUME,"decimal(25,4)"
+capacity_detail_pt_RA,RECOMMENDED_ULD_VOLUME,"decimal(25,4)"
+capacity_detail_pt_RA,STACK_EFFICIENCY,double
+capacity_detail_pt_RA,ULD_MATCHING,"decimal(38,13)"
+capacity_detail_pt_RA,PLAN_STACK_EFFICIENCY,double
+capacity_detail_pt_RA,PLAN_ULD_MATCHING,double
+capacity_detail_pt_RA,STACK_EFFICIENCY-PLAN_STACK_EFFICIENCY,double
+capacity_detail_pt_RA,ULD_MATCHING-PLAN_ULD_MATCHING,double
+capacity_detail_pt_RA,TIMESTAMP DETAILS WHEN SPECIFIC RECORD CREATED,timestamp
+capacity_detail_pt_RA,TIMESTAMP DETAILS WHEN SPECIFIC RECORD GOT UPDATED,timestamp
+capacity_detail_pt_RA,,string
+,,
+CAPACITY_OVERVIEW,DATE,date
+CAPACITY_OVERVIEW,TAIL DETAILS OF FLIGHT,string
+CAPACITY_OVERVIEW,FIELD DETAILS,string
+CAPACITY_OVERVIEW,ACTUAL VALUE IN KLBS,double
+CAPACITY_OVERVIEW,Actual Vs Business Plan,double
+CAPACITY_OVERVIEW,Actual vs Forecast File,double
+CAPACITY_OVERVIEW,Actual vs Weekly Plan,double
+CAPACITY_OVERVIEW,"TPAC:1,AS-EU:2,AS-ME:3,OTHERS:4",int
+CAPACITY_OVERVIEW,CAPACITYIN KLBS,string
+CAPACITY_OVERVIEW,"PT+WT:1,PT:2,WT:3,OTHERS:4",int
+CAPACITY_OVERVIEW,"Total Flown:1
+Total Flight:2
+Net Weight:3
+LF%:4
+Void Pos:5
+PWLF%:6
+CWLF%:7
+OTHERWISE:4",int
+CAPACITY_OVERVIEW,"BP2 - col(""Field"") == ""Total Flight Flown"",col(""BP_Total_Capacity"")/1000)",double
+CAPACITY_OVERVIEW,"FF2 - col(""Field"") == ""Total Flight Flown"",col(""FF_total_capacity"")/1000)",double
+CAPACITY_OVERVIEW,"WP2 - when(col(""Field"") == ""Total Flight Flown"",col(""WP_total_capacity"")/1000)",double
+CAPACITY_OVERVIEW,REGION DETAILS,string
+CAPACITY_OVERVIEW,TIMESTAMP DETAILS WHEN SPECIFIC RECORD CREATED,timestamp
+CAPACITY_OVERVIEW,TIMESTAMP DETAILS WHEN SPECIFIC RECORD GOT UPDATED,timestamp
+,,
+capacity_detail_wt_RA,CATEGORY,string
+capacity_detail_wt_RA,SHIPMENT_TIMESTAMP,timestamp
+capacity_detail_wt_RA,CARRIER_CODE,string
+capacity_detail_wt_RA,COMMERCIAL_LINE_HAUL_ORIGIN,string
+capacity_detail_wt_RA,COMMERCIAL_LINE_HAUL_DEST,string
+capacity_detail_wt_RA,NET_WEIGHT_IN LBS,double
+capacity_detail_wt_RA,CHARGEBALE NET WEIGHT,double
+capacity_detail_wt_RA,PIVOT WEIGHT IN LBS,double
+capacity_detail_wt_RA,NET WEIGHT IN LBS,double
+capacity_detail_wt_RA,COUNTING BASED ON SHEIN COUNT DETAILS,bigint
+capacity_detail_wt_RA,TOTAL COUNT DETAILS BASED ON A_SHP_NBR,bigint
+capacity_detail_wt_RA,TIMESTAMP DETAILS WHEN SPECIFIC RECORD CREATED,timestamp
+capacity_detail_wt_RA,TIMESTAMP DETAILS WHEN SPECIFIC RECORD GOT UPDATED,timestamp
