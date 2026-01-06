@@ -1,0 +1,28 @@
+
+==========================================================
+      FEDEX OPSIUM GOLD LAYER: EXECUTIVE SUMMARY
+==========================================================
+PERIOD ANALYZED: 31 Days (Jan 2025)
+TOTAL CARGO VOLUME: 3,646,684.85 LBS
+AVERAGE FLEET UTILIZATION (LF): 66.23%
+
+FINANCIAL IMPACT:
+----------------------------------------------------------
+TOTAL BASE REVENUE:      $12,403,392.41
+TOTAL OPTIMIZED REVENUE: $13,557,396.40
+TOTAL REVENUE LIFT:      $1,154,003.97
+ROI IMPROVEMENT:         9.30%
+
+STRATEGY EXECUTION:
+----------------------------------------------------------
+UPSELL (Surge Pricing):  600 instances
+PROMO (Discounting):     432 instances
+STABLE (Base Pricing):   427 instances
+
+REGIONAL RANKING (BY PROFIT LIFT):
+  REGION  REVENUE_DIFF  LOAD_FACTOR  WEIGHT_LBS
+ AS-ME:3     348210.77    68.647555   911657.08
+ AS-EU:2     327875.36    65.069086  1147194.39
+  TPAC:1     291811.06    68.121641   929338.23
+OTHERS:4     186106.78    62.921500   658495.15
+==========================================================
