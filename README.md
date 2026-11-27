@@ -2,11 +2,11 @@
 
 **Demand simulation · Capacity allocation · Dynamic pricing · Prescriptive analytics**
 
-![Python](https://img.shields.io/badge/Python-3-blue) ![Pandas](https://img.shields.io/badge/Pandas-Analytics-purple) ![NumPy](https://img.shields.io/badge/NumPy-Simulation-blue) ![Opsium](https://img.shields.io/badge/Opsium_2026-Finalist-orange)
+![Python](https://img.shields.io/badge/Python-3-blue) ![Pandas](https://img.shields.io/badge/Pandas-Analytics-purple) ![NumPy](https://img.shields.io/badge/NumPy-Simulation-blue) ![Opsium](https://img.shields.io/badge/Opsium_2026_|_IIT_Madras-Finalist-orange)
 
 A Python-based decision-support prototype for air cargo revenue management. The system simulates regional cargo demand, allocates demand across fleet categories, introduces supplemental capacity using threshold-based rules, and evaluates load-factor-driven pricing against a flat-rate baseline.
 
-**Competition:** Opsium 2026 — Finalist | **Team:** Silvercrest | **My contribution:** End-to-end technical development.
+**Competition:** Opsium 2026, IIT Madras — Finalist | **Team:** Silvercrest | **My contribution:** End-to-end technical development.
 
 ## Results at a glance
 
